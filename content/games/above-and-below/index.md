@@ -4,6 +4,7 @@ featured_image: 'above-below-featured.jpg'
 mode: 'competitive'
 difficulty: 'medium'
 duration: 90
+featured: true
 ---
 O *Above and Below* é um jogo competitivo onde cada jogador procura construir uma nova e próspera aldeia, após a anterior ter sido atacada por bárbaros.
 Durante esta construção, os habitantes descobrem uma vasta rede de túneis subterrâneos cheios de mistérios e riquezas a ser explorados.
